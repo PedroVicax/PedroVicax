@@ -1,17 +1,4 @@
-## Hi there 👋
-
-<!--
-**PedroVicax/PedroVicax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...# 👋 Olá, eu sou Pedro César
+# 👋 Olá, eu sou Pedro César
 
 💻 Estudante de **Ciência da Computação** (6º semestre) apaixonado por tecnologia e desenvolvimento web.  
 🚀 Buscando constantemente aprender novas ferramentas e criar soluções inovadoras.  
@@ -48,6 +35,3 @@ Here are some ideas to get you started:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro%20César-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pedrodelgo/)<br/>
 [![E-mail](https://img.shields.io/badge/Email-pedrocesardelgado%40gmail.com-red?style=for-the-badge&logo=gmail)](mailto:pedrodelg.dev@gmail.com)<br/>
 [![GitHub](https://img.shields.io/badge/GitHub-PedroDelgo-black?style=for-the-badge&logo=github)](https://github.com/PedroDelgo)<br/>
-
-- ⚡ Fun fact: ...
--->
